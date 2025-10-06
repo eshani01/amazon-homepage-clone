@@ -12,5 +12,5 @@ HTML5
 CSS3
 
 STATUS:
-WOrk in progress (adding responsiveness and more content)
+Work in progress (adding responsiveness and more content)
 
