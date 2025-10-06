@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: arial;
+    border: border-box;
+}
+
+body {
+    background-color: #e6e6e6;
+}
+/* hover border */
+.border {
+    border: 2px solid transparent;
+}
+.border:hover {
+    border: 2px solid white;
+}
+/* hover border */
+
+
+.navbar {
+    height:8vh ;
+    background-color: #0f1111;
+    display: flex;
+    color: white;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* logo */
+img {
+    height: 4.4vh;
+    width: 6vw;
+    margin-top: 2vh;
+    margin-left:.25vw;
+}
+
+/* address */
+.nav-address {
+    margin: 1vh;
+}
+.address {
+    display: flex;
+        
+}
+
+#deliver {
+    margin-left:1.25vw;
+    font-size: 0.85rem;
+    color: #cccccc;
+}
+#location {
+    margin-left: 0.025vw;
+    font-size: 1 rem;
+    color: #ffffff;
+}
+
+/* search engine */
+#maindrop {
+    color: #0f1111;
+    background-color: #e6e6e6;
+    font-size: 1rem;
+    border: none;
+    border-top-left-radius:4px ;
+    border-bottom-left-radius:4px ;
+    width: 3.4vw;
+}
+
+
+.nav-search {
+    display: flex;
+    width: 900px;
+    height: 40px;
+    border: none; 
+    margin-top: 0.18%;
+}
+
+
+#searchEngine {
+    width: 802px;
+    height: 40px;
+    font-size: 14px;
+    border: none;
+}
+
+.nav-searchlogo {
+    width: 45px;
+    height: 40px;
+    background-color: #FF9900;
+    font-size: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #0f1111;
+    border: none;
+    border-top-right-radius:4px ;
+    border-bottom-right-radius:4px ;
+}
+
+.search-border {
+    border: 2px solid transparent;
+    border-radius:5px ;
+    
+}
+.search-border:hover {
+    border: 2px solid #FF9900;
+    border-radius:5px ;
+   ;
+}
+
+/* language */
+.nav-language {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#language {
+    width: 1vw;
+    background-color: #0f1111;
+    border :none;
+    color: white;
+}
+
+#eng {
+    width: 1.1vw;
+    height: 1.5vh; 
+}
+
+#en {
+    font-size: 0.9rem;
+    margin-left: 2px;
+    font-weight: 600; 
+}
+
+#en, #language {
+    transform: translateY(0.9vh);
+}
+
+/* accounts */
+.nav-account {
+    margin: 13px;
+}
+
+/* orders */
+.nav-orders {
+    margin: 13px;
+}
+
+.nav-first {
+    font-size: 0.85 rem;
+}
+
+.nav-second {
+    font-size: 1 rem;
+    font-weight: 700;
+}
+
+/* cart */
+.nav-cart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.nav-cart i {
+    font-size: 30px;   
+}
+
+/* panel */
+.panel {
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.icon-all {
+    width: 45px;
+    font-size: 16px;
+    padding: 8px 9px 8px 9px;
+}
+
+.panel-one {
+    height: 27px;
+    padding: 6px 5px 0px 5px;
+}
+
+.panel-two {
+    font-size: 14px;
+    padding: 8px 5px 8px 5px;
+}
+
+/* content */
+.main-image {
+    background-image: url(main.jpg);
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    
+}
+
+#to-india {
+    
+    background-color: white;
+    height: 2.5rem;
+    text-align: center;
+    width: 80%;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    margin: 90px;
+}
+#india a{
+    color: blue;
+}
+
+
+/* 3 divs */
+.sections {
+    display: flex;
+    justify-content: space-evenly;
+    transform: translateY(-50px);
+}
+.box {
+    background-color: white;
+    width: 350px;
+    height: 400px;
+}
+
+.box h3 {
+    margin: 30px;
+    font-size: 19px;
+}
+/* home ess box */
+#box-12-pics {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;    
+}
+
+.home-img {
+    height: 98px;
+}
+
+.four-text {
+    font-size: 12px;
+}
+
+#box-12-link {
+    margin-left: 20px;
+    font-size: 12px;
+    color: blue;
+}
+
+#home-decor, #bedding {
+    transform: translateY(-10px);
+}
+#cleaning, #home-storage {
+    transform: translateY(-30px);
+}
+
+/* games */
+.game-img {
+    height: 270px;
+    width: 310px;
+    margin: 20px;
+    transform: translateY(-35px);
+}
+
+.game-link{
+    margin-left: 20px;
+    font-size: 12px;
+    color: blue;
+    transform: translateY(-30px);
+}
+
+/* kitchen */
+
+.kitchen-image {
+    display: flex;
+    justify-content: space-evenly;
+}
+#kitchen-img1 {
+    width: 300px;
+    height: 145px;
+    margin-left: 25px;
+    transform: translateY(-28px);
+}
+#cooker-text {
+    margin-left: 25px;
+    transform: translateY(-28px);
+}
+
+.kitchen-img {
+    width: 90px;
+    height: 70px;
+    margin: 10px;
+    transform: translateY(-20px);
+}
+
+/* footer */
+
+.footer {
+    background-color: #232f3e;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bottom-footer {
+    background-color: #0f1111;
+    height: 400px;
+}
+
+#foot-box1 {
+    height: 291px;
+    width: 140px;
+    color: white;
+}
+.foot-head {
+    font-size: 16px;
+    margin: 10px;
+}
+.foot-body {
+    font-size: 14px;
+    margin: 10px;
+}
+
+#foot-box2 {
+    height: 291px;
+    width: 184px;
+    color: white;
+}
+.space {
+    height: 300px;
+    width: 100px;
+}
+
+#foot-box4 {
+    height: 291px;
+    width: 160px;
+    color: white;
+}
+#foot-box3 {
+    height: 291px;
+    width: 222px;
+    color: white;
+}
+
